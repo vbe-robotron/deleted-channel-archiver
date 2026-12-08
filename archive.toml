@@ -1,0 +1,23 @@
+# deleted-channel-archiver - 設定ファイル
+#
+# 現行チャンネルは [[channels]]、Wayback Machine の
+# スナップショットは [[snapshots]] に追加します。
+#
+# チャンネルの追記:
+#   uv run deleted-channel-archiver channels --add "https://www.youtube.com/@example"
+
+[download]
+# 動画の保存先（チャンネル名ごとのサブディレクトリが作られます）
+dir = "downloads"
+
+# 取得対象の現行チャンネル
+# [[channels]]
+# name = "example"
+# url = "https://www.youtube.com/@example"
+
+# 削除済み・非公開チャンネルの Wayback Machine スナップショット
+# タイムスタンプは Wayback の URL
+# (https://web.archive.org/web/<timestamp>/<url>) から取得できます。
+# [[snapshots]]
+# timestamp = "20171009152843"
+# url = "https://www.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx"

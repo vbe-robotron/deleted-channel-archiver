@@ -1,7 +1,7 @@
 [project]
-name = "chukakuha-arciver"
+name = "deleted-channel-archiver"
 version = "0.1.0"
-description = "Archive video material related to Doro Chiba and Chukakuha"
+description = "Archive videos from YouTube channels, including deleted channels via the Wayback Machine"
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -10,14 +10,12 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "bs4>=0.0.2",
     "httpx[http2]>=0.28.1",
-    "requests>=2.34.2",
     "yt-dlp>=2026.10.26",
 ]
 
 [project.scripts]
-chukakuha-arciver = "chukakuha_arciver:main"
+deleted-channel-archiver = "deleted_channel_archiver.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.1,<0.14.0"]
