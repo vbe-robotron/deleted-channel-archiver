@@ -11,4 +11,5 @@ wheels/
 
 # Downloaded media
 downloads/
+downloads_*/
 
