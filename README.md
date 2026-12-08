@@ -1,6 +1,11 @@
 # deleted-channel-archiver
 
+[![PyPI](https://img.shields.io/pypi/v/deleted-channel-archiver.svg)](https://pypi.org/project/deleted-channel-archiver/)
+[![Python](https://img.shields.io/pypi/pyversions/deleted-channel-archiver.svg)](https://pypi.org/project/deleted-channel-archiver/)
+
 YouTube チャンネルの動画をローカルへ保存する汎用アーカイバーです。現行チャンネルから [yt-dlp](https://github.com/yt-dlp/yt-dlp) で取得するほか、Wayback Machine に残る過去のチャンネルページから動画 ID を抽出し、削除済み・非公開になったチャンネルの映像も取得できます。
+
+*YouTube channel archiver for live and deleted channels.*
 
 ## 特徴
 
@@ -40,11 +45,27 @@ YouTube チャンネルの動画をローカルへ保存する汎用アーカイ
 - `ffmpeg`（映像と音声の結合に使用）
 - JavaScript ランタイム（`deno` / `node` / `bun` のいずれか。ライブ YouTube 取得時に推奨）
 
-## セットアップ
+## インストール
+
+PyPI からインストールする場合:
 
 ```bash
+uv tool install deleted-channel-archiver
+# または
+pipx install deleted-channel-archiver
+# または
+pip install deleted-channel-archiver
+```
+
+開発用にリポジトリを取得する場合:
+
+```bash
+git clone https://github.com/vbe-robotron/deleted-channel-archiver.git
+cd deleted-channel-archiver
 uv sync
 ```
+
+以下のコマンド例は、開発環境では `uv run deleted-channel-archiver ...`、PyPI からインストールした場合は `deleted-channel-archiver ...` として実行できます。
 
 ## 使い方
 

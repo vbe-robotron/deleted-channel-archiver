@@ -9,10 +9,27 @@ authors = [
     { name = "Nordbahnhof", email = "323519151+vbe-robotron@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
+keywords = ["youtube", "archive", "yt-dlp", "wayback-machine", "video"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Video",
+    "Topic :: System :: Archiving",
+]
 dependencies = [
     "httpx[http2]>=0.28.1",
     "yt-dlp>=2026.10.26",
 ]
+
+[project.urls]
+Homepage = "https://github.com/vbe-robotron/deleted-channel-archiver"
+Repository = "https://github.com/vbe-robotron/deleted-channel-archiver"
+Issues = "https://github.com/vbe-robotron/deleted-channel-archiver/issues"
 
 [project.scripts]
 deleted-channel-archiver = "deleted_channel_archiver.cli:main"
